@@ -1,5 +1,3 @@
-import java.util.List;
-
 record Person(String name, int age) {}
 
 void main() {
@@ -16,7 +14,7 @@ void main() {
             .toList();
 
     for (var person : processedPeople) {
-        System.out.println(personInfo(person));
+        IO.println(personInfo(person));
     }
 }
 
@@ -26,7 +24,8 @@ String personInfo(Person person) {
                 name + " is a teenager.";
         case Person(String name, int age) when age >= 20 && age < 40 ->
                 name + " is an adult.";
-        case Person(String name, int age) ->
+        case Person(String name, _) ->
                 name + " is middle-aged.";
     };
 }
+
