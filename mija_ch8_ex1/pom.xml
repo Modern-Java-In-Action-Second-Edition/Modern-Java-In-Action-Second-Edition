@@ -7,6 +7,12 @@
     <groupId>org.vendor</groupId>
     <artifactId>mija_ch8_ex1</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>library</module>
+        <module>application</module>
+        <module>device-diagnostics</module>
+    </modules>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
