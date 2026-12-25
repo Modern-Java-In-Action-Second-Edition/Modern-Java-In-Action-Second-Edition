@@ -1,6 +1,7 @@
 package org.vendor.devices;
 
 import org.vendor.devices.protocol.ResponseDecoder;
+import org.vendor.units.TemperatureUnit;
 
 public class DeviceClient {
 
@@ -8,5 +9,9 @@ public class DeviceClient {
 
     public double readTemperature() {
         return decoder.decodeTemperature();
+    }
+
+    public TemperatureUnit temperatureUnit() {
+        return TemperatureUnit.CELSIUS;
     }
 }

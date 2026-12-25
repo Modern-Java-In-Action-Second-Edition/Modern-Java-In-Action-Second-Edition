@@ -12,6 +12,7 @@
         <module>library</module>
         <module>application</module>
         <module>device-diagnostics</module>
+        <module>measurement-units</module>
     </modules>
 
     <properties>
